@@ -21,7 +21,7 @@ class Menu {
 
             }
             boolean found = false;
-            for (j = 0; j <= Dishes.length; j++) {
+            for (j = 0; j < Dishes.length; j++) {
                 if (Dishes[j].equalsIgnoreCase(choice)) {
                         total += Prices[j];
                         found = true;
@@ -90,6 +90,7 @@ class Menu {
 //        System.out.println("your total bill has "+num+" dishes and ur total is "+price);
 //    }
 //}
+
 
 
 
